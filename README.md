@@ -15,5 +15,4 @@ Build a form that keeps its text, scroll position and errors after the phone tur
 ## Files
 - screenshots/ (proof screenshots) and test_video (link or file name)
 
-## Repository
-[Paste your GitHub repo link here]
+
