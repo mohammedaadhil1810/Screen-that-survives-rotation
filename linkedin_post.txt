@@ -1,0 +1,9 @@
+Lesson 16 of my Full Stack Mobile App Development course at trainingtrains.com: a screen that survives rotation.
+
+Phones stop, pause and restart all day, so a form has to keep what the user typed. I built a form that keeps its text, scroll position and errors when the phone turns or the app goes to the background. I tested it on a real phone and recorded a short video.
+
+What I learned: state needs to live somewhere that survives a screen rebuild.
+
+Code and README: [your repo link]
+
+#Flutter #MobileDevelopment #LearningInPublic #TrainingTrains
